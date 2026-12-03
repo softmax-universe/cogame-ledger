@@ -60,7 +60,7 @@ coworld upload-policy coworld-ledger:latest \
   --name my-ledger \
   --run /bin/ledger-player \
   --secret-env COWORLD_LLM_ENABLED=true \
-  --secret-env COWORLD_LLM_MODEL=anthropic/claude-haiku-4.5 \
+  --secret-env COWORLD_LLM_MODEL=anthropic/claude-haiku-5.5 \
   --secret-env PLAYER_PROMPT="Read the partner record before you trust ..."
 ```
 
